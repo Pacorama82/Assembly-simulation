@@ -1,4 +1,3 @@
-# Assembly-simulation
 # Simulation Engine Prototype
 
 This project demonstrates a prototype event-driven simulation engine for a ride-hailing scenario. The simulation processes events in chronological order, updating the state of cars and riders as events occur.
